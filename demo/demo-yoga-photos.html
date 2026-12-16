@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prana Yoga Studio, Bhopal</title>
+<meta name="claude:search" content="Demo website for a fictional yoga studio in Bhopal. Calm sage and sand look with an illustrated tree pose on a glowing sun, an interactive breathing circle, class timetable tabs for morning and evening and a free trial form. Resembles a modern wellness studio homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe6;--ink:#233b2e;--mut:#5f7266;--sage:#8fa58a;--deep:#2f4a3a;--sun:#e98a5b;--card:#fffaf2;--on:#f4efe6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14231b;--ink:#eaf1e8;--mut:#a8bdad;--card:#1d3326;--deep:#d6e6cf;--on:#14231b}}
+:root[data-theme="dark"]{--bg:#14231b;--ink:#eaf1e8;--mut:#a8bdad;--card:#1d3326;--deep:#d6e6cf;--on:#14231b}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font:600 1.5rem Fraunces,Georgia,serif;text-decoration:none;display:flex;gap:8px;align-items:center}
+nav{display:flex;gap:28px;align-items:center;font-weight:500}nav a{text-decoration:none;color:var(--mut)}
+.btn{display:inline-flex;gap:10px;align-items:center;background:var(--deep);color:var(--on);padding:14px 30px;border:0;border-radius:50px;font:700 1rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center;padding:20px 0 70px}
+h1{font-size:clamp(2.8rem,6.4vw,5rem);letter-spacing:-.03em}
+h1 span{display:block;overflow:hidden}h1 b{display:block;font-weight:500;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
+h1 span:nth-child(2) b{animation-delay:.18s;font-style:italic;color:var(--sun)}h1 span:nth-child(3) b{animation-delay:.36s}
+@keyframes up{to{transform:none}}
+.hero p{color:var(--mut);max-width:28em;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.art{display:none}.ph{width:100%;max-width:450px;margin:auto;aspect-ratio:.82;border-radius:230px 230px 30px 30px;background:url(https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=70) center/cover,linear-gradient(160deg,#ffd9b8,#e98a5b);box-shadow:0 30px 60px rgba(47,74,58,.25);animation:fl 7s ease-in-out infinite}.art0{width:100%;max-width:470px;margin:auto;overflow:visible}
+.sun{transform-box:fill-box;transform-origin:center;animation:pu 6s ease-in-out infinite}
+@keyframes pu{50%{transform:scale(1.07)}}
+.fl{animation:fl 6s ease-in-out infinite}.fl2{animation:fl 8s -3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px) rotate(6deg)}}
+.pose{animation:sw 5s ease-in-out infinite;transform-origin:200px 430px}
+@keyframes sw{50%{transform:rotate(1.6deg)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px}
+.stats div{background:var(--card);border-radius:24px;padding:22px;text-align:center;color:var(--mut);font-size:.92rem}
+.stats b{display:block;font:500 2.4rem Fraunces,Georgia,serif;color:var(--ink)}
+section{padding:70px 0}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);letter-spacing:-.02em;margin-bottom:14px}
+.sub{color:var(--mut);max-width:34em;margin:0 0 30px}
+.br{background:linear-gradient(rgba(35,59,46,.86),rgba(35,59,46,.9)),url(https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1400&q=70) center/cover,#2f4a3a;color:var(--on);border-radius:36px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:50px}
+.br p{opacity:.85}
+.orb{width:min(100%,300px);aspect-ratio:1;margin:auto;position:relative;display:grid;place-items:center}
+.orb i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#f6c3a4,#e98a5b 60%,#c96a3f);animation:br 8s ease-in-out infinite alternate;box-shadow:0 0 80px rgba(233,138,91,.5)}
+.orb i+i{inset:-18px;background:none;border:2px solid rgba(255,255,255,.35);box-shadow:none;animation-delay:-.4s}
+@keyframes br{0%{transform:scale(.55)}100%{transform:scale(1)}}
+.orb span{position:relative;font:italic 500 1.7rem Fraunces,Georgia,serif;color:#fff}
+.tabs{display:inline-flex;background:var(--card);border-radius:50px;padding:5px;margin-bottom:22px}
+.tabs button{background:none;border:0;border-radius:40px;padding:11px 28px;font:700 .95rem "DM Sans",sans-serif;color:var(--mut);cursor:pointer;transition:background .3s,color .3s}
+.tabs button[aria-selected=true]{background:var(--deep);color:var(--on)}
+.tt{display:grid;gap:12px;animation:fade .5s both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.r{background:var(--card);border-radius:22px;padding:20px 26px;display:grid;grid-template-columns:110px 1fr auto;gap:18px;align-items:center;transition:transform .3s}
+.r:hover{transform:translateX(8px)}
+.r b{font:500 1.7rem Fraunces,Georgia,serif}.r h3{font-size:1.35rem}.r small{color:var(--mut)}
+.lv{border-radius:30px;padding:5px 16px;font-size:.8rem;font-weight:700;color:#fff}
+.join{border-radius:36px;background:linear-gradient(135deg,rgba(185,205,178,.9),rgba(233,201,168,.9)),url(https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=1400&q=70) center/cover,#cfd9bd;color:#233b2e;padding:54px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.join p{opacity:.85}.join h2{color:#233b2e}
+form{display:grid;gap:12px}
+input,select{padding:15px 20px;border:0;border-radius:40px;font:inherit;background:#fffaf2;color:#233b2e}
+#ok{display:none;font:500 1.7rem Fraunces,Georgia,serif}
+footer{text-align:center;padding:34px;color:var(--mut);font-size:.9rem}
+@media(max-width:800px){.hero,.br,.join{grid-template-columns:1fr}nav a:not(.btn){display:none}.stats{grid-template-columns:1fr}.br,.join{padding:30px}.r{grid-template-columns:1fr;gap:4px}.lv{justify-self:start;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 b{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e98a5b"/><path d="M12 6c3 3 3 7 0 12-3-5-3-9 0-12z" fill="#fff"/></svg>Prana</a><nav><a href="#breathe">Breathe</a><a href="#classes">Classes</a><a class="btn" href="#join">Free trial</a></nav></header>
+<div class="hero">
+<div><h1><span><b>Find your</b></span><span><b>calm,</b></span><span><b>every day.</b></span></h1><p>A quiet yoga and meditation studio in Bhopal. Gentle teachers, small classes and a space to slow down, whether you are a first timer or years into your practice.</p><div class="cta"><a class="btn" href="#join">Book a free class</a><a class="btn o" href="#classes">See timetable</a></div></div>
+<svg class="art" viewBox="0 0 400 480" role="img" aria-label="Illustration of a person in tree pose in front of a sun">
+<defs><radialGradient id="g" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ffd9b8"/><stop offset="1" stop-color="#e98a5b"/></radialGradient></defs>
+<circle class="sun" cx="200" cy="220" r="170" fill="url(#g)" opacity=".9"/><circle cx="200" cy="220" r="205" fill="none" stroke="#8fa58a" stroke-width="2" stroke-dasharray="4 10"/>
+<g class="fl"><path d="M50 120c30-30 70-20 80 10-30 20-70 20-80-10z" fill="#8fa58a"/></g><g class="fl2"><path d="M330 330c-30-30-70-20-80 10 30 20 70 20 80-10z" fill="#6f8f6a"/></g><g class="fl2"><circle cx="340" cy="90" r="14" fill="#fffaf2"/></g>
+<ellipse cx="200" cy="440" rx="130" ry="14" fill="#2f4a3a" opacity=".85"/>
+<g class="pose" stroke="#233b2e" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M200 432V300"/><path d="M200 300l50 44-42 20"/><path d="M200 300V214"/><path d="M200 222l-34-70 34-52M200 222l34-70-34-52"/><circle cx="200" cy="178" r="24" fill="#233b2e" stroke="none"/></g>
+</svg>
+<div class="ph" role="img" aria-label="Woman practising yoga"></div>
+</div>
+<div class="stats"><div><b><span data-n="12">0</span>+</b>Classes every week</div><div><b><span data-n="4">0</span>.9</b>Student rating</div><div><b><span data-n="900">0</span>+</b>Members at Prana</div></div>
+</div>
+<section id="breathe"><div class="wrap"><div class="br">
+<div><h2>Take one minute to breathe</h2><p>Follow the circle. Breathe in as it grows, breathe out as it shrinks. This is how every class at Prana begins.</p></div>
+<div class="orb" aria-live="polite"><i></i><i></i><span id="bl">Breathe in</span></div>
+</div></div></section>
+<section id="classes" style="padding-top:0"><div class="wrap">
+<h2>Find your class</h2><p class="sub">Small batches of 12, taught by certified teachers. Every first class is free.</p>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-i="0">Morning</button><button role="tab" aria-selected="false" data-i="1">Evening</button></div>
+<div class="tt" id="tt"></div>
+</div></section>
+<section id="join" style="padding-top:0"><div class="wrap"><div class="join">
+<div><h2>Your first class is on us</h2><p>Leave your number and we will call to book your free class. Mats and props are provided.</p></div>
+<div><form id="f"><input required placeholder="Your name" aria-label="Your name"><input required type="tel" placeholder="Phone number" aria-label="Phone number"><select aria-label="Interest"><option>Hatha yoga</option><option>Vinyasa flow</option><option>Yin and restore</option><option>Meditation</option></select><button class="btn" type="submit" style="justify-content:center">Book free class</button></form><div id="ok">Thank you. See you on the mat!</div></div>
+</div></div></section>
+<footer>Prana Yoga Studio, Bhopal. Demo design only.</footer>
+<script>
+var D=[[["6:00 am","Hatha Yoga","Slow, steady poses for strength and balance","Beginner","#6f8f6a"],["7:30 am","Vinyasa Flow","Breath linked movement that builds heat","All levels","#e98a5b"],["9:00 am","Prenatal Yoga","Safe, gentle practice for mothers to be","Gentle","#b07fb0"]],[["5:30 pm","Power Vinyasa","A strong, energising flow after work","Intermediate","#c96a3f"],["6:45 pm","Yin and Restore","Long, quiet holds to release the day","Gentle","#5f8aa8"],["8:00 pm","Guided Meditation","Breath, stillness and sleep ready calm","All levels","#2f4a3a"]]];
+var tt=document.getElementById('tt'),b=document.querySelectorAll('.tabs button');
+function show(i){tt.style.animation='none';tt.offsetHeight;tt.style.animation='';tt.innerHTML=D[i].map(function(c){return '<div class="r"><b>'+c[0]+'</b><div><h3>'+c[1]+'</h3><small>'+c[2]+'</small></div><span class="lv" style="background:'+c[4]+'">'+c[3]+'</span></div>'}).join('');b.forEach(function(x,j){x.setAttribute('aria-selected',j==i)})}
+b.forEach(function(x){x.addEventListener('click',function(){show(+x.dataset.i)})});show(0);
+var bl=document.getElementById('bl'),inh=true;setInterval(function(){inh=!inh;bl.textContent=inh?'Breathe in':'Breathe out'},4000);
+document.querySelectorAll('[data-n]').forEach(function(el){var n=+el.dataset.n,s=null;(function st(t){s=s||t;var k=Math.min((t-s)/1800,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en-IN');if(k<1)requestAnimationFrame(st)})(performance.now())});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.style.display='none';document.getElementById('ok').style.display='block'});
+</script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vidya Shikhar Academy, Bhopal</title>
+<meta name="claude:search" content="Demo website for a fictional coaching institute in Bhopal. Warm wood-panel hero with an illustrated teacher and student at a table, lime and forest green accents, rounded cards, batch tabs and an enquiry form. Inspired by modern consulting firm websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#f6f3f0;--ink:#173a2c;--mut:#5d6f66;--lime:#bde84a;--card:#f6f3f0;--wh:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f18;--soft:#16302a;--ink:#eaf3ee;--mut:#a6bdb2;--card:#16302a;--wh:#1d3b33}}
+:root[data-theme="dark"]{--bg:#0e1f18;--soft:#16302a;--ink:#eaf3ee;--mut:#a6bdb2;--card:#16302a;--wh:#1d3b33}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;padding:10px}
+a{color:inherit}
+.hero{position:relative;overflow:hidden;border-radius:28px;min-height:620px;color:#fff;padding:20px 28px;display:flex;flex-direction:column;background:url(https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=70) center/cover,repeating-linear-gradient(90deg,#8a5a34 0 18px,#744a2a 18px 36px,#9a6a40 36px 46px)}.scene{display:none}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.05) 45%,rgba(0,0,0,.35))}
+.bar{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:3}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.25rem;text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#173a2c;font-style:normal;font-size:1.1rem}
+nav{display:flex;gap:28px;font-size:.92rem}nav a{text-decoration:none}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:40px;padding:11px 22px;font:600 .92rem "Work Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--lime);color:#173a2c;transition:transform .25s}
+.pill:hover{transform:translateY(-2px)}
+.ar{width:34px;height:34px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#173a2c}
+.scene{position:absolute;left:0;right:0;bottom:0;height:78%;z-index:1}.scene svg{width:100%;height:100%}
+.gest{animation:gest 3s ease-in-out infinite;transform-origin:150px 200px}
+@keyframes gest{50%{transform:rotate(-6deg)}}
+.hl{position:relative;z-index:2;margin-top:90px;max-width:520px}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.08;font-weight:600;margin:0 0 22px;text-shadow:0 2px 20px rgba(0,0,0,.35)}
+h1 span{display:inline-block;transform:translateY(24px);opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+h1 span:nth-child(2){animation-delay:.12s}h1 span:nth-child(3){animation-delay:.24s}h1 span:nth-child(4){animation-delay:.36s}h1 span:nth-child(5){animation-delay:.48s}
+@keyframes up{to{transform:none;opacity:1}}
+.cta{display:flex;gap:8px;align-items:center}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative;z-index:3;margin-top:auto;padding-top:40px}
+.tabs button{border:0;border-radius:14px;padding:16px 20px;font:600 .8rem "Work Sans",sans-serif;text-align:left;cursor:pointer;color:#fff;background:rgba(255,255,255,.22);backdrop-filter:blur(10px);transition:background .3s,color .3s}
+.tabs button[aria-selected=true]{background:#fff;color:#173a2c}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.info{position:relative;z-index:3;margin-top:12px;background:rgba(255,255,255,.16);backdrop-filter:blur(12px);border-radius:16px;padding:16px 20px;font-size:.95rem;min-height:70px;animation:fade .5s both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;padding:50px 0}
+.k{background:var(--card);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:18px;transition:transform .35s}
+.k:hover{transform:translateY(-8px)}
+.k h3{margin:0;font-size:1.05rem;line-height:1.3;color:var(--ink);font-weight:600;max-width:12em}
+.tg{display:inline-block;border:1px solid color-mix(in srgb,var(--mut) 40%,transparent);border-radius:20px;padding:3px 12px;font-size:.7rem;font-weight:600;margin-bottom:12px;color:var(--mut)}
+.k .top{display:flex;justify-content:space-between}.k .ar{background:var(--wh);color:var(--ink)}
+.art{border-radius:16px;height:190px;overflow:hidden;margin-top:auto}.art svg{width:100%;height:100%;display:block}
+.k.lm{background:var(--lime);color:#173a2c}.k.lm h3{color:#173a2c}.k.lm .tg{color:#173a2c;border-color:#173a2c66}.k.lm .ar{background:#fff;color:#173a2c}
+.big{font-size:4.2rem;font-weight:700;line-height:1;letter-spacing:-.04em;margin:auto 0 0}.big small{display:block;font:500 .95rem "Work Sans",sans-serif;letter-spacing:0;margin-top:8px}
+.sv{background:var(--soft);border-radius:28px;padding:56px 28px;text-align:center}
+.sv h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.15;font-weight:500;margin:0 auto 34px;max-width:15em}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.s{border-radius:20px;height:210px;padding:18px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .35s}
+.s:hover{transform:translateY(-8px)}.s svg{position:absolute;top:18px;left:18px;width:46px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s b{font-size:1.1rem}.s small{opacity:.9}
+.enq{margin-top:10px;border-radius:28px;background:#173a2c;color:#fff;padding:54px 34px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.enq h2{font-size:clamp(1.9rem,3.8vw,2.8rem);line-height:1.1;margin:0 0 10px;font-weight:600}.enq p{opacity:.85}
+form{display:grid;gap:12px}
+input,select{padding:15px 20px;border:0;border-radius:40px;font:inherit;background:#fff;color:#173a2c}
+#ok{display:none;font-size:1.5rem;font-weight:700;color:var(--lime)}
+footer{text-align:center;padding:24px;color:var(--mut);font-size:.88rem}
+@media(max-width:860px){nav{display:none}.three,.sg,.enq{grid-template-columns:1fr}.tabs{grid-template-columns:1fr}.hero{min-height:760px}.hl{margin-top:50px}.enq{padding:30px 22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 span{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="scene"><svg viewBox="0 0 1000 480" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<rect y="330" width="1000" height="150" fill="#ece8e2"/><rect y="320" width="1000" height="22" fill="#f8f6f2"/>
+<g transform="translate(560 40)"><circle cx="150" cy="80" r="44" fill="#4a2c20"/><circle cx="150" cy="90" r="36" fill="#7a4a35"/><path d="M80 300c0-120 30-170 70-170s70 50 70 170z" fill="#f4f1ea"/><path d="M110 150l40 150M190 150l-40 150" stroke="#cfc7b8" stroke-width="6"/><g class="gest"><path d="M80 170l-40 70" stroke="#7a4a35" stroke-width="24" stroke-linecap="round"/><circle cx="34" cy="248" r="16" fill="#7a4a35"/></g><path d="M220 170l40 60" stroke="#7a4a35" stroke-width="24" stroke-linecap="round"/></g>
+<g transform="translate(300 100)"><circle cx="330" cy="60" r="38" fill="#2a1a14"/><circle cx="330" cy="70" r="30" fill="#c58f6b"/><path d="M270 260c0-100 20-140 60-140s60 40 60 140z" fill="#8aa0b8"/><path d="M300 150h60v110h-60z" fill="#6f879f" opacity=".5"/></g>
+<g><path d="M360 330l120-60 100 30-120 60z" fill="#2e3a40"/><path d="M370 322l108-52 4 6-104 50z" fill="#10171a"/><rect x="640" y="320" width="50" height="26" rx="6" fill="#fff"/></g>
+</svg></div>
+<div class="bar"><a class="logo" href="#"><i>&#10022;</i>Vidya Shikhar</a><nav><a href="#">Home</a><a href="#sv">Batches</a><a href="#enq">About</a><a href="#enq">Contact</a></nav><a class="pill" href="#enq">Free demo class</a></div>
+<div class="hl"><h1><span>Your</span> <span>trusted</span> <span>preparation</span> <span>partner</span></h1><div class="cta"><a class="pill" href="#enq">Free demo class</a><span class="ar"><svg width="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 10L10 2M4 2h6v6"/></svg></span></div></div>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-i="0">SCHOOL BOARDS</button><button role="tab" aria-selected="false" data-i="1">GOVERNMENT EXAMS</button><button role="tab" aria-selected="false" data-i="2">UPSC AND MPPSC</button></div>
+<div class="info" id="info"></div>
+</div>
+<section class="three">
+<div class="k"><div class="top"><div><span class="tg">WHO WE ARE</span><h3>Bhopal's coaching academy for serious students</h3></div><span class="ar"><svg width="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 10L10 2M4 2h6v6"/></svg></span></div>
+<div class="art" style="background:url(https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70) center/cover"><svg style="display:none" viewBox="0 0 300 190"><rect width="300" height="190" fill="#c9e0d3"/><rect x="30" y="120" width="240" height="14" rx="6" fill="#fff"/><circle cx="90" cy="70" r="20" fill="#7a4a35"/><path d="M60 120c0-40 10-50 30-50s30 10 30 50z" fill="#173a2c"/><circle cx="160" cy="76" r="18" fill="#c58f6b"/><path d="M134 120c0-34 8-44 26-44s26 10 26 44z" fill="#bde84a"/><circle cx="225" cy="70" r="20" fill="#4a2c20"/><path d="M195 120c0-40 10-50 30-50s30 10 30 50z" fill="#fff"/></svg></div></div>
+<div class="k lm"><span class="tg">RESULTS</span><h3>Selections across government exams and boards</h3><p class="big"><span data-n="1800">0</span>+<small>students selected in 14 years</small></p></div>
+<div class="k"><div class="top"><div><span class="tg">WEEKLY TESTS</span><h3>Every student is tested and reviewed every week</h3></div><span class="ar"><svg width="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 10L10 2M4 2h6v6"/></svg></span></div>
+<div class="art"><svg viewBox="0 0 300 190"><rect width="300" height="190" fill="#dfe9c4"/><rect x="40" y="110" width="30" height="60" rx="6" fill="#173a2c"/><rect x="90" y="80" width="30" height="90" rx="6" fill="#173a2c"/><rect x="140" y="50" width="30" height="120" rx="6" fill="#bde84a"/><rect x="190" y="30" width="30" height="140" rx="6" fill="#173a2c"/><path d="M45 100l50-30 50-30 55-20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div></div>
+</section>
+<section class="sv" id="sv"><h2>Where bold ambition gets a clear plan</h2>
+<div class="sg">
+<div class="s" style="background:linear-gradient(160deg,#2f7d5b,#173a2c)"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H4zM8 21h8M12 17v4"/></svg><b>School boards</b><small>Classes 9 to 12</small></div>
+<div class="s" style="background:linear-gradient(160deg,#6a8f1f,#3d5a12)"><svg viewBox="0 0 24 24"><path d="M12 3l9 5H3zM5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/></svg><b>Government exams</b><small>SSC, Railway, Banking</small></div>
+<div class="s" style="background:linear-gradient(160deg,#c9783a,#7a3f17)"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z"/></svg><b>UPSC and MPPSC</b><small>Prelims, Mains, interview</small></div>
+<div class="s" style="background:linear-gradient(160deg,#3a7ea8,#173a5c)"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 00-4 10.5V17h8v-3.5A6 6 0 0012 3zM9 21h6"/></svg><b>Nursing exams</b><small>Recruitment preparation</small></div>
+</div></section>
+<section class="enq" id="enq">
+<div><h2>Start with a free demo class</h2><p>Share your details and the academy office will call to fix a demo slot. No fee, no obligation.</p></div>
+<div><form id="f"><input required placeholder="Student name" aria-label="Student name"><input required type="tel" placeholder="Phone number" aria-label="Phone number"><select aria-label="Batch"><option>School boards</option><option>Government exams</option><option>UPSC and MPPSC</option><option>Nursing exams</option></select><button class="pill" type="submit" style="justify-content:center;padding:15px">Send enquiry</button></form><div id="ok">Thank you! We will call you soon.</div></div>
+</section>
+<footer>Vidya Shikhar Academy, Bhopal. Demo design only.</footer>
+<script>
+var T=["Classes 9 to 12 in Maths, Science and Commerce. Evening and weekend batches with a daily doubt hour.","Railway, SSC, Banking and Nursing exams. Weekly mock tests and previous year paper practice.","Prelims, Mains and interview guidance. Answer writing review and a monthly mentor call."],inf=document.getElementById('info'),b=document.querySelectorAll('.tabs button');
+function show(i){inf.style.animation='none';inf.offsetHeight;inf.style.animation='';inf.textContent=T[i];b.forEach(function(x,j){x.setAttribute('aria-selected',j==i)})}
+b.forEach(function(x){x.addEventListener('click',function(){show(+x.dataset.i)})});show(0);
+document.querySelectorAll('[data-n]').forEach(function(el){var n=+el.dataset.n,s=null;(function st(t){s=s||t;var k=Math.min((t-s)/1800,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en-IN');if(k<1)requestAnimationFrame(st)})(performance.now())});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.style.display='none';document.getElementById('ok').style.display='block'});
+</script>
+</body>
+</html>

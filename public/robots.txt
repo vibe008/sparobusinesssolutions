@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /gym/dashboard
+Disallow: /clinic/dashboard
+Disallow: /yoga/dashboard
+Disallow: /coaching/dashboard
+Disallow: /architecture/dashboard
+Disallow: /architecture/portal
+Disallow: /interior-design/dashboard
+Disallow: /interior-design/portal
+Disallow: /pet-shop/dashboard
+Disallow: /analytics
+Disallow: /api/
